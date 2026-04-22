@@ -1,0 +1,31 @@
+Location_ID,Location_Name,Type,Taluk_or_Zone,Latitude,Longitude,Priority,Waste_kg_per_day
+1,Trichy Central Bus Stand,Hub,Trichy,10.7905,78.7047,High,500
+2,Cantonment,Urban,Trichy,10.8,78.68,High,500
+3,Thillai Nagar,Urban,Trichy,10.824,78.69,High,500
+4,Woraiyur,Urban,Trichy,10.815,78.673,Medium,300
+5,Srirangam,Town,Srirangam,10.862,78.693,High,500
+6,Samayapuram,Town,Manachanallur,10.931,78.736,High,500
+7,Manachanallur,Town,Manachanallur,10.888,78.7,Medium,300
+8,Lalgudi,Town,Lalgudi,10.875,78.82,Medium,300
+9,Pullambadi,Town,Lalgudi,10.94,78.91,Medium,300
+10,Thiruverumbur,Town,Thiruverumbur,10.78,78.74,High,500
+11,Ariyamangalam,Zone,Corporation,10.79,78.73,High,500
+12,Golden Rock,Zone,Corporation,10.79,78.72,High,500
+13,BHEL Township,Industrial,Thiruverumbur,10.785,78.76,High,500
+14,Kattur,Urban,Thiruverumbur,10.81,78.76,Medium,300
+15,Navalpattu,Town,Thiruverumbur,10.83,78.77,Medium,300
+16,Panjappur,Urban,Trichy,10.76,78.7,High,500
+17,Edamalaipatti Pudur,Urban,Trichy,10.77,78.67,Medium,300
+18,Crawford,Urban,Trichy,10.775,78.695,Medium,300
+19,Subramaniyapuram,Urban,Trichy,10.78,78.685,Medium,300
+20,No.1 Tollgate,Urban,Srirangam,10.85,78.73,Medium,300
+21,Jeeyapuram,Village,Trichy,10.82,78.62,Low,150
+22,Somarasampettai,Village,Srirangam,10.89,78.65,Low,150
+23,Allur,Village,Trichy,10.86,78.61,Low,150
+24,Sirugamani,Town,Lalgudi,10.91,78.79,Low,150
+25,Musiri,Town,Musiri,10.95,78.45,Medium,300
+26,Thuraiyur,Town,Thuraiyur,11.15,78.6,Medium,300
+27,Thottiyam,Town,Thottiyam,10.9,78.35,Low,150
+28,Manapparai,Town,Manapparai,10.6,78.42,Medium,300
+29,Marungapuri,Town,Marungapuri,10.5,78.35,Low,150
+30,Uppiliapuram,Town,Thuraiyur,11.26,78.51,Low,150
